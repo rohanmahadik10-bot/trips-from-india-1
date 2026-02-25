@@ -1,0 +1,7 @@
+{
+  "name": "Trips From India",
+  "description": "High-energy Gen-Z travel portal for affordable international trips from India. Specialized for budget explorers, couples, and seniors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
